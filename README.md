@@ -28,4 +28,3 @@ npm run build
 이슈 → 작업 브랜치 → PR → 개발자 리뷰 및 머지
 
 - [Backend 저장소](https://github.com/yoonyoungyang/moour-backend)
-- [기존 통합 저장소](https://github.com/yoonyoungyang/moour)

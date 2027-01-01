@@ -30,4 +30,5 @@ jobs:
         run: npm run build
       - name: Summarize build
         if: ${{ !cancelled() }}
-        run: echo "Frontend build: ${{ steps.build.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          echo "Frontend build: ${{ steps.build.outcome }}" >> "$GITHUB_STEP_SUMMARY"

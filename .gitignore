@@ -1,0 +1,15 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# React / Node
+node_modules/
+dist/
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
